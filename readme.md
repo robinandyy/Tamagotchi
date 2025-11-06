@@ -1,5 +1,4 @@
-Meagan Mann 20mmm27@queensu.ca
-Robin Andersen 19risa@queensu.ca
+Built in collaboration with Meagan Mann 20mmm27@queensu.ca
 
 # Tamagotchi PDDL Model
 
@@ -26,3 +25,4 @@ The pet also has:
 
 ```bash
 enhsp-2020 --domain tamagotchi_domain.pddl --problem tamagotchi_problem.pddl -sp plan.out
+
